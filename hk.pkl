@@ -1,0 +1,13 @@
+// git hooks for this repo, run by hk (installed via mise).
+// Activate once per clone with: hk install
+amends "package://github.com/jdx/hk/releases/download/v2.14.0/hk@2.14.0#/Config.pkl"
+import "package://github.com/jdx/hk/releases/download/v2.14.0/hk@2.14.0#/Builtins.pkl"
+
+hooks {
+  // Block any commit whose staged content contains a secret.
+  ["pre-commit"] {
+    steps {
+      ["gitleaks"] = (Builtins.gitleaks) { scan = "staged" }
+    }
+  }
+}
