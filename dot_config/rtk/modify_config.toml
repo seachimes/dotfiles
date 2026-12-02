@@ -1,0 +1,6 @@
+{{- /* chezmoi:modify-template */ -}}
+{{- /* Set only [hooks] suppress_hook_warning and keep every other key as rtk
+       wrote it. The Bash hook runs rtk through a wrapper script, and rtk only
+       recognizes a hook whose command is exactly `rtk hook claude`, so without
+       this every rtk command warns "No hook installed". */ -}}
+{{ fromToml .chezmoi.stdin | setValueAtPath "hooks.suppress_hook_warning" true | toToml }}
