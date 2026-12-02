@@ -20,9 +20,9 @@ typeset -U path PATH
 # User-local binaries
 export PATH="$HOME/.local/bin:$PATH"
 
-# pnpm
+# pnpm (11+ puts global bins in $PNPM_HOME/bin)
 export PNPM_HOME="$HOME/.local/share/pnpm"
-export PATH="$PNPM_HOME:$PATH"
+export PATH="$PNPM_HOME/bin:$PNPM_HOME:$PATH"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
@@ -30,3 +30,7 @@ export BUN_INSTALL="$HOME/.bun"
 
 # Vite+ (https://viteplus.dev)
 [ -f "$HOME/.vite-plus/env" ] && . "$HOME/.vite-plus/env"
+
+# Machine-specific settings and secrets; not managed by chezmoi. Last so it
+# can override anything above.
+[ -f "$HOME/.zshenv.local" ] && . "$HOME/.zshenv.local"
