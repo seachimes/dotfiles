@@ -11,3 +11,5 @@ hk.pkl
 .ssh/**
 .gnupg/**
 .netrc
+.zshenv.local
+.claude/CLAUDE.local.md
