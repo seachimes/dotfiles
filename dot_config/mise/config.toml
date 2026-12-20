@@ -33,7 +33,7 @@ zoxide = "0.11.0"
 # AI tooling — rtk (token-reducing CLI proxy)
 "github:rtk-ai/rtk" = "1.4.0"
 "github:herdrdev/herdr" = "0.9.5"      # herdr — agent-aware terminal multiplexer (tmux replacement)
-zig = "0.16.0"
+zig = "0.17.1"
 "github:yusukebe/ax" = "0.1.25"      # ax — the AI-era curl (yusukebe)
 "github:microsoft/apm" = "0.42.0"   # apm — Agent Package Manager, deps for skills/agents/MCP across Claude/Codex/etc.
 ghq = "1.12.0"                      # ghq — clone/manage repos in a tidy ~/ghq/<host>/<owner>/<repo> tree (Ctrl-G in zsh)
